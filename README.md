@@ -116,6 +116,16 @@ The following workflows were checked separately against the local MongoDB instan
 
 The suite does not yet include automated Express route or MongoDB integration tests. The main user workflow to try is create, search, filter by status, edit, mark done/reopen, and delete.
 
+## Screenshots
+
+### Request board
+
+![Fieldflow request board with four sample requests, status tabs, and summary cards](docs/screenshots/fieldflow-board.png)
+
+### Create request form
+
+![Create request form with title, context, status, priority, owner, and due date fields](docs/screenshots/create-request-form.png)
+
 ## Demo
 
 Start with the sample-data step above to see a mixed-status board. Then add a request, search by owner, switch the status tabs, update an item, and delete a sample row. The responsive layout collapses the navigation on narrow screens. The focused demo preview is available at `http://localhost:5173/` while the development servers are running.
