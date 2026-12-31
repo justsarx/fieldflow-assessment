@@ -1,0 +1,7 @@
+node_modules/
+client/dist/
+.env
+coverage/
+.local-mongo-data/
+.npm-cache/
+.DS_Store
